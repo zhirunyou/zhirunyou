@@ -9,7 +9,10 @@ Software and systems engineer focused on distributed AI training/inference infra
 | Repository | PR | Engineering Scope |
 | :--- | :--- | :--- |
 | **NVIDIA-NeMo/Automodel** | [#5495](https://github.com/NVIDIA-NeMo/Automodel/pull/5495) | Fixed MoE router unselected-group bias in `Gate._route_scores` via `-inf` masking and empty-batch guards across DeepSeek-V3/V3.2 and GLM-4.5 model families. |
-| **Tencent/AngelSlim** | [#442](https://github.com/Tencent/AngelSlim/pull/442) | Eliminated four DeepSpeed ZeRO-3 / distributed collective deadlocks and non-rank-0 QAT scale desyncs in streaming I/O, backed by multi-process PyTorch Gloo integration tests. |
+| **microsoft/PyRIT** | [#5556](https://github.com/microsoft/PyRIT/pull/5556) | Unified credential-header scrubbing across `HTTPTarget` fingerprints, `LiteLLMChatTarget` identifiers, and cross-origin redirects to prevent secret leakage. |
+| **Tencent/AngelSlim** | [#462](https://github.com/Tencent/AngelSlim/pull/462) | Added BF16/FP8-safe quantization metrics, streaming PTQ error diagnostics across six quantizers, and pre-destroy Rank-0 distributed report export. |
+| **Tencent/AngelSlim** | [#442](https://github.com/Tencent/AngelSlim/pull/442), [#456](https://github.com/Tencent/AngelSlim/pull/456) | Eliminated DeepSpeed ZeRO-3 / FSDP collective deadlocks, non-rank-0 QAT scale desyncs, and KV-scale/fake-save export hazards, backed by multi-process PyTorch Gloo tests. |
+| **Tencent/AngelSlim** | [#457](https://github.com/Tencent/AngelSlim/pull/457) | Fixed Eagle3 speculative decoding multi-device `KVCache` segment mapping, `cat(dim)` parity, CPU offload return semantics, and `head_dim` fallback. |
 
 ---
 
